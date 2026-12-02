@@ -1,5 +1,10 @@
 # Ocean Sensor Network Simulator
 
+
+https://github.com/user-attachments/assets/9fd2b6d2-3d7e-4a37-9f39-39a06289de5a
+
+
+
 An interactive, browser-based simulation of an underwater acoustic sensor network. The user routes data packets through a mesh of six underwater sensors to a surface base station, keeps the network running through ocean events and node failures, and delivers an emergency alert against the clock.
 
 The simulation demonstrates core wireless sensor network concepts: shortest-path routing, energy-aware link costs, congestion and packet loss, fault tolerance through rerouting, and priority traffic.
